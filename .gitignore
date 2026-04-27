@@ -1,0 +1,11 @@
+node_modules/
+.chrome-profile-note/
+.tmp-subs/
+data/
+logs/*.log
+logs/*.png
+*.png
+.DS_Store
+.env
+package-lock.json
+error-*.png
